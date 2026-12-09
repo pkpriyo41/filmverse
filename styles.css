@@ -20,3 +20,12 @@
     -webkit-background-clip: border-box !important;
     background-clip: border-box !important;
 }
+a
+#hero-title span {
+    color: #2563EB !important;
+    background: none !important;
+    background-image: none !important;
+    -webkit-text-fill-color: #2563EB !important;
+    -webkit-background-clip: unset !important;
+    background-clip: unset !important;
+}
