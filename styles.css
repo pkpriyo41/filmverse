@@ -5,3 +5,9 @@
 @media(max-width:650px){.site-header{height:66px}.site-header nav{gap:14px}.site-header nav a{font-size:.82rem}.hero{grid-template-columns:1fr;padding-top:55px;padding-bottom:35px}.hero-art{height:190px;order:-1}.hero-disc{width:145px;height:145px}.hero-disc span{font-size:2rem}.orbit-one{width:230px;height:90px}.orbit-two{width:270px;height:125px}.spark-one{right:15%}.hero h1{font-size:3.15rem}.search-form button{padding:0 15px}.section-heading{align-items:start;flex-direction:column;gap:5px}.show-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}.poster-wrap{height:220px}.card-info{padding:11px}.about-section{grid-template-columns:1fr;gap:12px;padding-top:42px;padding-bottom:42px}footer{align-items:flex-start;flex-direction:column;gap:9px}}
 @media(max-width:380px){.site-header nav{gap:9px}.site-header nav a{font-size:.75rem}.show-grid{grid-template-columns:1fr 1fr}.poster-wrap{height:180px}.hero h1{font-size:2.65rem}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important}}
+
+#hero-title span {
+    background: none !important;
+    color: #22D3EE !important;
+    -webkit-text-fill-color: #22D3EE !important;
+}
